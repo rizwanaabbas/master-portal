@@ -61,3 +61,4 @@ config.bat
 # Local env dumps
 cib_env.zip
 *.env.zip
+/init
