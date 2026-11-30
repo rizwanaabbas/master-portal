@@ -66,3 +66,4 @@ cib_env.zip
 
 # Bank-specific Own Company themes (visual editor; not deployed from git)
 /public/assets/css/themes/custom/
+/init
